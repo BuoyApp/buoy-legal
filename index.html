@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root { --brand: #3a5a75; }
+  :root { --brand: #0F1E33; --accent: #FF4D3D; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { height: 100%; }
   body {
@@ -45,7 +45,7 @@
     line-height: 1;
   }
   .tagline { color: rgba(255,255,255,0.72); }
-
+  .wordmark .dot { color: var(--accent); margin-left: -0.05em; }
   .cta {
     display: inline-flex;
     align-items: center;
@@ -132,7 +132,7 @@
     </div>
 
     <div class="copy">
-      <h1 class="wordmark">buoy</h1>
+      <h1 class="wordmark">buoy<span class="dot">.</span></h1>
       <p class="tagline">Make plans with your people</p>
 
       <a class="cta" href="#" id="appstore">
